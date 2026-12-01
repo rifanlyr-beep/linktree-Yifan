@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@source "./index.html";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-image:
+      linear-gradient(135deg, rgba(10, 10, 12, 0.55), rgba(69, 10, 10, 0.7)),
+      url("./bg.jpeg");
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+  }
+}
